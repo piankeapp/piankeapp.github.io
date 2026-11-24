@@ -87,7 +87,8 @@
     };
     // Weekly social videos link to /get?youtube, ?ig, ?tiktok or ?fb: one link serves both stores, and
     // each platform is counted apart (Play referrer, App Store ct named like the iOS post kit's links).
-    var social = { youtube: 1, ig: 1, tiktok: 1, fb: 1 };
+    // Text posts on LinkedIn and in LINE groups use /get?linkedin and /get?line the same way.
+    var social = { youtube: 1, ig: 1, tiktok: 1, fb: 1, linkedin: 1, line: 1 };
     if (Object.prototype.hasOwnProperty.call(social, tag)) {
       known[tag] = "utm_source=social-" + tag + "&utm_medium=social&utm_campaign=weekly-video";
     }
