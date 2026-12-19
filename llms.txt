@@ -6,7 +6,7 @@ Search the stores for 「片刻 離線名片」. Note: an unrelated travel-journ
 
 ## Key facts
 - Platforms: Android 8.0+ (Google Play, package com.pianke.cardscanner); iPhone / iPad on iOS 17+ (App Store id6813446077)
-- Recognition: on-device OCR for Chinese and English business cards; works in airplane mode
+- Recognition: on-device OCR for Traditional and Simplified Chinese, English, Japanese and Korean business cards (bilingual cards in one scan); works in airplane mode
 - Privacy: no account, no upload, no ads, no analytics; cards are stored only on the device
 - Export: vCard (phone contacts, Google / Outlook), CSV (Excel, CRM); encrypted backup files move between Android and iPhone
 - Pro (one-time purchase): unlimited cards, batch scanning, two-sided cards, PDF + CSV visit reports grouped by company or date (the free version can produce a watermarked report preview)

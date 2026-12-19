@@ -650,7 +650,7 @@
       "name": "片刻 Pianke"
     },
     "featureList": [
-      "裝置端 OCR,離線辨識中英文名片",
+      "裝置端 OCR,離線辨識中、英、日、韓文名片",
       "不需帳號、不上傳雲端",
       "匯出 vCard、CSV",
       "PDF + CSV 拜訪報告(Pro)",
@@ -690,7 +690,7 @@
       "name": "片刻 Pianke"
     },
     "featureList": [
-      "裝置端 OCR,離線辨識中英文名片",
+      "裝置端 OCR,離線辨識中、英、日、韓文名片",
       "不需帳號、不上傳雲端",
       "匯出 vCard、CSV",
       "PDF + CSV 拜訪報告(Pro)",
@@ -719,6 +719,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "不需要。打開就能用,沒有登入畫面。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "可以辨識哪些語言的名片?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "繁體中文、簡體中文、英文、日文、韓文都可以,Android 和 iPhone / iPad 都支援。中英、中日這類雙語名片一次就能辨識,英文名字會自動填進「英文姓名」。辨識全部在手機上離線完成。"
       }
     },
     {
@@ -844,7 +852,7 @@
       <div class="txt">
         <span class="eyebrow" data-en="01 / A card in your hand">01 / 剛收到的那張名片</span>
         <h2 data-en="Point at a card. Pianke does the rest.">對準名片,剩下交給片刻。</h2>
-        <p data-en="It auto-detects the edges, straightens the image, then recognizes the text and parses it into fields — all on-device. Got it wrong? Just edit, or fix the raw text and re-parse.">自動偵測邊緣、轉正校正,接著在本機辨識文字並解析成欄位。認錯了?直接改,或編輯原始文字重新解析。</p>
+        <p data-en="It auto-detects the edges, straightens the image, then recognizes the text and parses it into fields — all on-device. Reads Chinese (Traditional and Simplified), English, Japanese and Korean cards. Got it wrong? Just edit, or fix the raw text and re-parse.">自動偵測邊緣、轉正校正,接著在本機辨識文字並解析成欄位。中文(繁體、簡體)、英文、日文、韓文名片都能辨識。認錯了?直接改,或編輯原始文字重新解析。</p>
         <ul class="flist">
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span><span data-en="Name, company, title, phone, email, address, website in one pass">姓名、公司、職稱、電話、Email、地址、網站一次解析</span></li>
           <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span><span data-en="Phones auto-typed: mobile / work / fax">電話自動分類:行動 / 公司 / 傳真</span></li>
@@ -1326,6 +1334,10 @@
       <details class="qa">
         <summary><span data-en="Do I need an account?">需要註冊帳號嗎?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
         <div class="a"><p data-en="No. Open the app and start; there is no sign-in screen.">不需要。打開就能用,沒有登入畫面。</p></div>
+      </details>
+      <details class="qa">
+        <summary><span data-en="Which languages can it read?">可以辨識哪些語言的名片?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <div class="a"><p data-en="Traditional and Simplified Chinese, English, Japanese and Korean, on both Android and iPhone / iPad. A bilingual card (Chinese and English, or Chinese and Japanese) is read in one scan, and the English name goes into its own field. Recognition runs offline on your phone.">繁體中文、簡體中文、英文、日文、韓文都可以,Android 和 iPhone / iPad 都支援。中英、中日這類雙語名片一次就能辨識,英文名字會自動填進「英文姓名」。辨識全部在手機上離線完成。</p></div>
       </details>
       <details class="qa">
         <summary><span data-en="With no internet permission, how do I buy Pro?">沒有網路權限,要怎麼購買 Pro?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
