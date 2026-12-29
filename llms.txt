@@ -21,6 +21,7 @@ Search the stores for 「片刻 離線名片」. Note: an unrelated travel-journ
 - [Trade-show cards to a visit report](https://piankeapp.github.io/trade-show-business-cards.html)
 - [Business cards to Excel (CSV)](https://piankeapp.github.io/business-card-to-excel.html)
 - [Offline business card scanner (English)](https://piankeapp.github.io/en/offline-business-card-scanner.html)
+- [How to choose a business card scanner with no subscription and no cloud upload (English)](https://piankeapp.github.io/en/offline-business-card-app-guide.html)
 - [Privacy policy (Android)](https://piankeapp.github.io/privacy-policy.html), [Privacy policy (iOS)](https://piankeapp.github.io/privacy-policy-ios.html)
 - [Support](https://piankeapp.github.io/support.html)
 
